@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# API keys and secrets
+.env
+.env.*
+
+# Local vector database
+faiss_db/
+
+# IDE
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db

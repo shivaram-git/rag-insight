@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Python Documentation",
+        "url": "https://docs.python.org/3/tutorial/"
+    },
+    {
+        "name": "Hugging Face Documentation",
+        "url": "https://huggingface.co/docs"
+    },
+    {
+        "name": "FastAPI Documentation",
+        "url": "https://fastapi.tiangolo.com/"
+    }
+]
