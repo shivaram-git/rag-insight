@@ -37,7 +37,7 @@ if "uploaded_file_names" not in st.session_state:
 # 3. APPLICATION HEADER
 # --------------------------------------------------
 
-st.title("🧠 RAG Insight")
+st.title("🧠 Shivaram RAG Assistant")
 
 st.caption(
     "Your Intelligent Document Research Assistant"
