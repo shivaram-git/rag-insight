@@ -10,7 +10,7 @@ from rag import build_vectorstore, ask_question
 # --------------------------------------------------
 
 st.set_page_config(
-    page_title="RAG Insight",
+    page_title="Shivaram RAG Assistant",
     page_icon="🧠",
     layout="wide"
 )
