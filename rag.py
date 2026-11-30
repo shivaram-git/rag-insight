@@ -6,6 +6,7 @@ import fitz
 from docx import Document as DocxDocument
 from dotenv import load_dotenv
 from groq import Groq
+import streamlit as st
 
 from langchain_core.documents import Document
 from langchain_text_splitters import RecursiveCharacterTextSplitter
@@ -20,10 +21,13 @@ from langchain_community.retrievers import BM25Retriever
 
 load_dotenv()
 
-GROQ_API_KEY = os.getenv("GROQ_API_KEY")
+try:
+    GROQ_API_KEY = st.secrets["GROQ_API_KEY"]
+except Exception:
+    GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 
 if not GROQ_API_KEY:
-    raise ValueError("GROQ_API_KEY is missing from .env")
+    raise ValueError("GROQ_API_KEY is missing.")
 
 client = Groq(api_key=GROQ_API_KEY)
 
